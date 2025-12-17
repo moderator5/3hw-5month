@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+
+
+.container{
+  @apply w-[1110px] mx-auto;
+}
